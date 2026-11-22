@@ -3,30 +3,42 @@
 -- Residential Electricity Price Analysis
 -- Data Quality Checks
 
--- 1. Count total records
+-- 1. Total records
 SELECT COUNT(*) AS total_records
 FROM electricity_2024;
 
--- 2. Check years included
+-- 2. Distinct years
 SELECT DISTINCT year
 FROM electricity_2024;
 
--- 3. Count unique states
+-- 3. Unique states
 SELECT COUNT(DISTINCT state) AS unique_states
 FROM electricity_2024;
 
--- 4. Identify duplicate state records
+-- 4. Duplicate year/state combinations
 SELECT year, state, COUNT(*) AS record_count
 FROM electricity_2024
 GROUP BY year, state
 HAVING COUNT(*) > 1;
 
--- 5. Check missing residential prices
+-- 5. Missing residential prices
 SELECT COUNT(*) AS missing_prices
 FROM electricity_2024
 WHERE res_price_cents_kwh IS NULL;
 
--- 6. Check invalid residential prices
-SELECT *
+-- 6. Invalid residential prices
+SELECT COUNT(*) AS invalid_prices
 FROM electricity_2024
 WHERE res_price_cents_kwh <= 0;
+
+-- 7. Combined data quality summary
+SELECT
+    COUNT(*) AS total_records,
+    COUNT(DISTINCT state) AS unique_states,
+    COUNT(*) FILTER (
+        WHERE res_price_cents_kwh IS NULL
+    ) AS missing_prices,
+    COUNT(*) FILTER (
+        WHERE res_price_cents_kwh <= 0
+    ) AS invalid_prices
+FROM electricity_2024;
