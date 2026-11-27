@@ -42,3 +42,15 @@ SELECT
         WHERE res_price_cents_kwh <= 0
     ) AS invalid_prices
 FROM electricity_2024;
+
+-- 8. Missing or blank state names
+SELECT COUNT(*) AS blank_states
+FROM electricity_2024
+WHERE state IS NULL
+   OR TRIM(state) = '';
+
+-- 9. Records outside the 2024 project scope
+SELECT COUNT(*) AS records_with_wrong_year
+FROM electricity_2024
+WHERE year <> 2024
+   OR year IS NULL;
