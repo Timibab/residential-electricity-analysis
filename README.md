@@ -44,3 +44,10 @@ pip install -r requirements.txt
 3. Import `data/electricity_2024_clean.csv` into the `electricity_2024` table using DBeaver.
 4. Run `sql/02_data_quality_checks.sql` to validate the imported data.
 5. Run `sql/03_analysis_queries.sql` to perform the residential electricity price analysis
+
+## Run the Analysis
+Run the Python analysis script from the repository root:
+
+```bash
+python src/analyze_electricity.py
+
