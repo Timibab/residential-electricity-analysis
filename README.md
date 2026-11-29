@@ -27,7 +27,7 @@
 ##### Dataset:
 
 ##### Cleaned 2024 U.S. electricity data covering 50 states and five electricity sectors.
-This project analyzes 2024 U.S. residential electricity prices to identify five states for further price review. The analysis found Hawaii had the highest residential electricity price at 42.86 cents/kWh, followed by California, Massachusetts, Conneticut, and Rhode Island.
+This project analyzes 2024 U.S. residential electricity prices to identify five states for further price review. The analysis found Hawaii had the highest residential electricity price at 42.86 cents/kWh, followed by California, Massachusetts, Connecticut, and Rhode Island.
 ## Install
 
 Create a virtual environment and install the required dependencies:
