@@ -1,15 +1,10 @@
-[
-        "# BAN 5003 - Business Analytics & AI\n",
-        "# Energy Analytics Team\n",
-        "# Project: Prioritizing U.S. States for Residential Electricity Price Review\n",
-        "# Responsibility: Python Analysis + Results\n",
-        "\n",
-        "import pandas as pd\n",
-        "import numpy as np\n",
-        "import matplotlib.pyplot as plt\n",
-        "import seaborn as sns\n",
-        "import random\n",
-        "import os\n",
+
+        import pandas as pd\n",
+        import numpy as np\n",
+        import matplotlib.pyplot as plt\n",
+        import seaborn as sns\n",
+        import random\n",
+        import os\n",
         "\n",
         "# Set random seeds for reproducibility\n",
         "np.random.seed(42)\n",
@@ -19,4 +14,3 @@
         "pd.set_option('display.float_format', '{:.2f}'.format)\n",
         "\n",
         "print(\"Libraries imported successfully!\")"
-      ]
