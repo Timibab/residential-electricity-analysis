@@ -6,7 +6,7 @@
 
 ##### Team:
 
-##### Energy Analytics Team
+##### Energy Analytics Team (Kristine Villanueva, Darla Rangel, Dat Nguyen, Timi Babatunde, Melissa Chen)
 
 ##### Project Title:
 
